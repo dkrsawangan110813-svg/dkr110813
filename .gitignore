@@ -1,0 +1,13 @@
+# Folder vendor (jika Anda pakai Composer)
+/vendor/
+
+# Folder cache dan logs CodeIgniter
+/application/cache/
+/application/logs/
+
+# File konfigurasi yang sensitif (JANGAN UPLOAD PASSWORD DB ANDA)
+# Anda bisa tambahkan file database.php di sini jika mau
+# /application/config/database.php 
+
+# File environment (jika pakai)
+.env
